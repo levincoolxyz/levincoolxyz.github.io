@@ -1,0 +1,291 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[UTF8, scheme=plain, fontset=none]{ctex}
+\usepackage{geometry}
+\geometry{left=1.4cm, right=1.4cm, top=1.15cm, bottom=1.15cm}
+
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\setCJKmainfont[
+  BoldFont={Microsoft YaHei/B},
+  ItalicFont={Adobe Kaiti Std}
+]{Adobe Song Std}
+\setCJKsansfont[BoldFont={Microsoft YaHei/B}]{Microsoft YaHei}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+\definecolor{urlblue}{HTML}{1A4E8A}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=urlblue,
+  linkcolor=urlblue,
+  citecolor=urlblue,
+  pdfauthor={凌峰},
+  pdftitle={凌峰简历}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\linespread{1.08}
+
+\titleformat{\section}
+  {\large\bfseries\sffamily}
+  {}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{3.5pt}
+
+\setlist[itemize]{
+  leftmargin=1.2em,
+  itemsep=1.2pt,
+  topsep=1.5pt,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+\newcommand{\entryhead}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\subentry}[2]{#1\hfill #2\par}
+
+\begin{document}
+
+% ==================== 个人信息 ====================
+\noindent
+\begin{minipage}[t]{0.78\textwidth}
+  {\fontsize{21}{24}\selectfont\bfseries\sffamily 凌峰}\\[6pt]
+  \small
+  工作单位：南开大学物理科学学院（办公室：伯苓楼 A505，天津 300071）\\
+  电子邮箱：\href{mailto:ling.feng@nankai.edu.cn}{ling.feng@nankai.edu.cn}；\quad 微信号：levincoolxyz\\
+  联系电话：+86 177 2535 1962\\
+  个人主页：\href{https://gofling.me/}{https://gofling.me/}；\quad 学院主页：\href{https://physics.nankai.edu.cn/lf1/main.psp}{中文} / \href{https://physics.nankai.edu.cn/_s21/lf1_en/main.psp}{EN}\\
+  学术主页：\href{https://scholar.google.com/citations?user=nTfZSioAAAAJ&hl=en}{Google Scholar}；\quad ORCID：\href{https://orcid.org/0000-0002-1766-073X}{0000-0002-1766-073X}\\
+  出生年月：1992 年 8 月；\quad 籍贯：安徽休宁县；\quad 户籍：天津\\
+  研究方向：生物物理，生物力学；软物质与活性物质，复杂系统自组织与涌现；运动纤毛，低雷诺数流体力学与微流变学；具身智能，强化学习与群体协同。
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.19\textwidth}
+  \vspace{0pt}
+  \raggedleft
+  \includegraphics[width=2.85cm]{portrait.jpg}
+\end{minipage}
+
+\vspace{2pt}
+
+% ==================== 工作经历 ====================
+\section*{工作经历}
+\entryhead{教授}{2026 - 至今}
+南开大学物理科学学院（学院主页：\href{https://physics.nankai.edu.cn/lf1/main.psp}{中文} / \href{https://physics.nankai.edu.cn/_s21/lf1_en/main.psp}{EN}）
+
+\vspace{3pt}
+\entryhead{博士后研究员}{2022.9 - 2025.12}
+德国亥姆霍兹慕尼黑研究中心，亥姆霍兹先锋校园 / 生物工程中心 (IBMI)，合作导师：Dr.~Janna Nawroth
+
+\vspace{3pt}
+\textbf{研究助理}\\
+\subentry{美国南加州大学，Kanso 仿生运动实验室，导师：Prof.~Eva Kanso}{2017.1 - 2022.8}
+\subentry{美国德克萨斯大学奥斯汀分校，空间研究中心 (CSR)，导师：Prof.~Srinivas Bettadpur}{2013.8 - 2015.12}
+
+% ==================== 教育背景 ====================
+\section*{教育背景}
+\entryhead{美国南加州大学，机械工程（流体力学），博士}{2016.8 - 2022.5}
+\begin{itemize}
+  \item 论文答辩日期：2022 年 2 月 18 日，学位授予日期：2022 年 5 月 13 日
+  \item 学位论文：纤毛力学与功能的跨尺度建模 (Multiscale Modeling of Cilia Mechanics and Functions)
+  \item 导师：Prof.~Eva Kanso
+  \item 答辩委员会：Prof.~Paul Newton, Prof.~Ivan Bermejo-Moreno, Prof.~Assad Oberai, Prof.~Christoph Haselwandter
+\end{itemize}
+
+\vspace{3pt}
+\entryhead{美国德克萨斯大学奥斯汀分校，数学 + 航天工程，理学学士（双学位）}{2010.8 - 2015.12}
+\begin{itemize}
+  \item 数学理学学士（纯数学方向），授予日期：2015 年 12 月
+  \item 航空航天工程理学学士（航天方向），授予日期：2015 年 12 月
+  \item 科学与工程计算方法证书，完成日期：2015 年 5 月（指导老师：Dr.~Rene Hiemstra, Prof.~Thomas J. R.~Hughes）
+  \item Halliburton 商业基础暑期学院，完成日期：2012 年 7 月
+\end{itemize}
+
+% ==================== 著作列表 ====================
+\section*{著作列表}
+
+\textbf{2026}
+\begin{itemize}
+  \item \textbf{F.~Ling}, Y.~Man, and E.~Kanso*, \textit{Flagellar Wave Reversal via Molecular Motor Asymmetry}（分子马达非对称性驱动的鞭毛波反转），\textbf{(in prep)}
+  \item B.~Wang, Q.~Sun, F.~Hu*, J.~Li, H.~Hu, \textbf{F.~Ling}*, J.~Xu, and L.~Pan*, \textit{A Cascaded Acoustofluidic Device with Full-Field Acoustic Coverage for Robust Size-Based Separation of Microparticle Mixtures}（全声场覆盖级联声流控微粒尺寸分选器件），\href{https://doi.org/10.1016/j.microc.2026.119407}{\textbf{Microchem.~J.}}
+  \item M.~Sedaghat*, P.~Anagnostopoulou, J.C.~Nawroth, L.~M\"uller, \textbf{F.~Ling}, A.~Pukaluk, M.~Schneiter, P.R.~Sears, and S.~Kassinos*, \textit{Multilayer Hydrodynamic Modeling of the Airway Surface Liquid Reveals Impaired Transport in HYDIN-Related Primary Ciliary Dyskinesia}（气道表面液多层流体力学建模揭示 HYDIN 相关原发性纤毛运动障碍中的输运受损），\href{https://doi.org/10.1016/j.bpj.2026.10.017}{\textbf{Biophys.~J.}}
+  \item M.C.~Melo-Narvaez, C.~Eger, W.~Bertrams, B.J.~Benedikter, \textbf{F.~Ling}, M.R.~Jones, A.L.~Jung, K.~Pauck, B.C.~Weckler, H.~Pott, T.~Procida-Kowalski, J.~Wilhelm, E.~Vollmeister, H.~Garn, A.~Kirschbaum, G.~Rohde, M.~Wygrecka, J.C.~Nawroth, C.~Talavera-L\'opez, B.~Schmeck, and M.~Lehmann*, \textit{Single-Cell Mapping Reveals CXCL11 as a Driver of Mucus Production and Inflammation in Influenza A Virus Exacerbation in COPD}（单细胞图谱揭示 CXCL11 驱动甲型流感病毒诱导的 COPD 急性加重中黏液分泌与炎症反应），\href{https://doi.org/10.1136/thorax-2025-224202}{\textbf{Thorax}}
+  \item \textbf{F.~Ling}, A.T.~\c{S}ahin, B.M.~Naranjo, S.~Aime, D.~Roth, A.~Pukaluk, N.~Tepho, R.~Augustin, B.~Zampa, A.S.~Vendrame, M.-C.~Klassen, E.~Emken, M.~Kiechle, M.G.~Stoleriu, P.~Mertsch, R.~Olmer, Y.~Tesfaigzi, O.~Lieleg, and J.C.~Nawroth*, \textit{A General High-Throughput Mucus Microrheology Platform for Quantitative and Scalable Mucus Phenotyping}（面向定量与可扩展黏液表型分析的通用高通量微流变平台），\href{https://doi.org/10.1002/advs.77750}{\textbf{Advanced Science}}
+  \item Y.~Jiao$^\#$, \textbf{F.~Ling}$^\#$, S.~Heydari$^\#$, N.~Heess, J.~Merel, and E.~Kanso*, \textit{Deep Dive into Model-Free Reinforcement Learning for Underwater Locomotion: Theory and Practice}（面向水下运动的无模型强化学习：理论与实践），\href{https://doi.org/10.1088/1748-3190/ae4930}{\textbf{Bioinspir.~Biomim.}}
+\end{itemize}
+
+\textbf{2025}
+\begin{itemize}
+  \item D.~Roth$^\#$, A.T.~\c{S}ahin$^\#$, \textbf{F.~Ling}, N.~Tepho, C.N.~Senger, E.J.~Quiroz, B.A.~Calvert, A.M.~van der Does, T.G.~G\"uney, S.~Glasl, A.~van Schadewijk, L.~von Schledorn, R.~Olmer, E.~Kanso, J.C.~Nawroth*, and A.L.~Ryan*, \textit{Structure-Function Relationships of Mucociliary Clearance in Human Airways}（人体气道黏液纤毛清除功能与其结构的关系），\href{https://doi.org/10.1038/s41467-025-57667-z}{\textbf{Nature Communications}}
+\end{itemize}
+
+\textbf{2024}
+\begin{itemize}
+  \item C.~Huang, \textbf{F.~Ling}, and E.~Kanso*, \textit{Collective Phase Transitions in Confined Fish Schools}（受限空间下鱼群的集体行为相变），\href{https://www.pnas.org/doi/10.1073/pnas.2406293121}{\textbf{PNAS}}
+  \item \textbf{F.~Ling}, T.~Essock-Burns, M.~McFall-Ngai, K.~Katija, J.C.~Nawroth* and E.~Kanso*, \textit{Flow Physics Guides Morphology of Ciliated Organs}（流体物理制约纤毛器官的形态），\href{https://rdcu.be/dPjs5}{\textbf{Nature Physics}}
+\end{itemize}
+
+\textbf{2023}
+\begin{itemize}
+  \item H.~Hang, Y.~Jiao, S.~Heydari, \textbf{F.~Ling}, J.~Merel, and E.~Kanso*, \textit{Interpretable and Generalizable Strategies for Stably Following Hydrodynamic Trails}（稳定追踪流体尾迹的可解释与可泛化策略），\href{https://doi.org/10.1101/2023.12.15.571932}{\textbf{BioRxiv}}
+\end{itemize}
+
+\textbf{2022}
+\begin{itemize}
+  \item A.V.~Kanale$^\#$, \textbf{F.~Ling}$^\#$, H.~Guo, S.F.~F\"urthauer, and E.~Kanso*, \textit{Spontaneous Phase Coordination and Fluid Pumping in Model Ciliary Carpets}（纤毛毯模型的自发相位协调与泵送功能），\href{https://www.pnas.org/doi/10.1073/pnas.2214413119}{\textbf{PNAS}}
+\end{itemize}
+
+\textbf{2021}
+\begin{itemize}
+  \item Y.~Jiao$^\#$, \textbf{F.~Ling}$^\#$, S.~Heydari$^\#$, N.~Heess, J.~Merel, and E.~Kanso*, \textit{Learning to Swim in Potential Flow}（在势流中学习游泳），\href{https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.6.050505}{\textbf{Phys.~Rev.~Fluids.}}
+  \item \textbf{F.~Ling} and E.~Kanso*, \textit{Octopus-Inspired Arm Movements}（类章鱼肢体的运动），\textbf{Bioinspired Sensing, Actuation, and Control in Underwater Soft Robotic Systems}（水下软体机器人仿生方式的传感、驱动与控制） \href{https://link.springer.com/chapter/10.1007/978-3-030-50476-2_11}{[章节链接]}
+\end{itemize}
+
+\textbf{2020}
+\begin{itemize}
+  \item Y.~Man$^\#$, \textbf{F.~Ling}$^\#$, and E.~Kanso*, \textit{Cilia Oscillations}（纤毛的摆动），\href{https://royalsocietypublishing.org/doi/10.1098/rstb.2019.0157}{\textbf{Phil.~Trans.~R.~S.~B}}
+\end{itemize}
+
+\textbf{2018}
+\begin{itemize}
+  \item \textbf{F.~Ling}, H.~Guo, and E.~Kanso*, \textit{Instability-driven Oscillations of Elastic Microfilaments}（不稳定性驱动弹性细丝的摆动），\href{https://royalsocietypublishing.org/doi/full/10.1098/rsif.2018.0594}{\textbf{J.~R.~S.~Interface}}
+\end{itemize}
+
+{\footnotesize $^\#$ - 共同一作 / equal contribution, * - 通讯作者}
+
+% ==================== 专利申请 ====================
+\section*{专利申请}
+\begin{itemize}
+  \item \textbf{2026}：J.C.~Nawroth, D.~Roth, D.~Payandehjoo, and \textbf{F.~Ling}, \textit{Device for Trapping Cells and System and Method for Examining Cells, in particular Ciliated Cells}（细胞捕获装置及用于检测细胞特别是纤毛细胞的系统与方法），欧洲专利申请 \textbf{EP26201585.2}（2026 年 8 月 28 日）。
+  \item \textbf{2023}：E.~Kanso, J.C.~Nawroth, \textbf{F.~Ling}, K.K.~Young, M.J.~McFall-Ngai, and M.~Shelley, \textit{Rational Design of Microfluidic Pumps Incorporating Actively Beating Cilia}（含主动摆动纤毛的微流控泵的理性设计），美国专利申请公开 \href{https://patents.google.com/patent/US20230158495A1/en}{\textbf{US 2023/0158495 A1}}（2022 年 9 月 19 日提交；临时专利号 63/281,513，2021 年 11 月 19 日）。
+\end{itemize}
+
+% ==================== 科研基金 ====================
+\section*{科研基金}
+\begin{itemize}
+  \item \textbf{2027 - 2029}：\textbf{主持}，国家自然科学基金青年科学基金项目（C类），批准号 T2600476，《基于多尺度耦合振子理论的运动纤毛器官演化形成与动力学》（在研）。
+  \item \textbf{2025}：\textbf{参与}，欧洲研究委员会概念验证项目 (ERC Proof of Concept Grant)，编号 101212905，\textit{AI4Cilia} (2025.3 - 2025.12)。
+  \item \textbf{2024 - 2025}：\textbf{参与}，大众基金会前沿研究项目 (Volkswagen Foundation Pioneering Research Grant)，\textit{Switchable flow networks in the brain} (2024.1 - 2025.12)。
+  \item \textbf{2022 - 2025}：\textbf{参与}，欧洲研究委员会启动基金 (ERC Starting Grant)，编号 950219，\textit{MecCOPD} (2022.9 - 2025.12)。
+  \item \textbf{2022 - 2024}：\textbf{参与}，美国国立卫生研究院 (NIH NHLBI) R01 项目，编号 HL152633，\textit{Quantitative analysis of mucociliary clearance in airway ciliopathies}（2022.1 - 2024.9，已结题）。
+\end{itemize}
+
+% ==================== 科研项目 ====================
+\section*{科研项目}
+\entryhead{高通量黏液微流变学和纤毛疾病原型分析}{{\small 合作：Dr.~J.~Nawroth, A.T.~\c{S}ahin, Prof.~O.~Lieleg, B.~Miller-Naranjo, Prof.~S.~Aime}}
+\begin{itemize}
+  \item 针对人体体外细胞实验 (in vitro ALI cell culture) 产出的众多黏液微量样本，构建基于差分动态显微技术 (DDM) 的高通量微流变学测量方法，并结合物理定量建模与机器学习技术，系统解析不同慢性气道疾病（如慢性阻塞性肺疾病 COPD、哮喘）中纤毛黏液清除功能的受损程度及其物理机制。
+\end{itemize}
+
+\vspace{2pt}
+\entryhead{跨尺度纤毛力学模型}{合作：Prof.~Eva Kanso, 满怡博士, Anup Kanale, Dr.~Janna Nawroth}
+\begin{itemize}
+  \item 构建跨尺度力学模型以解析单根纤毛摆动与大量纤毛同步协调的物理学原理：在微观将分子马达随机运动与纤毛非线性弹性力学及流体力学耦合，解释纤毛摆动的力学不稳定性与自发形态多样性；在中观以相位振荡器模拟大量纤毛的波状同步协调；在宏观以活性多孔介质流体力学 (active porous media) 刻画整体纤毛器官，揭示从单根纤毛到纤毛器官的结构与功能关系。
+\end{itemize}
+
+\vspace{2pt}
+\entryhead{具身智能 / 强化学习与集体行为涌现}{合作：Prof.~Eva Kanso, 焦雨生, 黄晨晨, Sina Heydari, Dr.~Josh Merel}
+\begin{itemize}
+  \item 结合降阶力学模型与无模型强化学习 (model-free RL)，研究鱼类与海星运动步态的形成与转变，并提炼有效随机运动模型，揭示边界条件和流体力学相互作用下鱼群集体运动的自发涌现与相变规律。
+\end{itemize}
+
+% ==================== 教学经历 ====================
+\section*{教学经历}
+\entryhead{主讲教师，\textit{English Skills as a Physicist}（物理学专业英语，PHYS0025），南开大学物理科学学院}{2026 秋季}
+面向 2024 级本科生，通过大学物理专题、原始研究论文精读与课堂实时互动讨论，培养独立的英文科学推理与学术交流能力。
+
+\vspace{2pt}
+\entryhead{主讲教师，\textit{Hands-on Introduction to Complex Systems}（复杂系统建模导论），南开大学物理科学学院}{2026 夏季}
+为期两周（32 学时）的全英文暑期课程，指导 32 名本科生以小组形式将复杂系统物理思想转化为极简模型、可复现数值模拟、参数研究与全英文汇报。
+
+\vspace{2pt}
+\subentry{\textbf{助教}，工程问题的计算方法 (AME 404)，美国南加州大学（主讲：Dr.~Takahiro Sakai）}{2021.8 - 2021.12}
+\subentry{\textbf{助教}，工程热力学 (AME 310)，美国南加州大学（主讲：Prof.~J.~Domaradzki, Prof.~A.~Penkova）}{2016.8 - 2016.12}
+
+% ==================== 奖励荣誉 ====================
+\section*{奖励荣誉}
+\subentry{\textbf{南开大学百名青年学科带头人培养计划（A类）}}{2026}
+\subentry{\textbf{玛丽・居里学者卓越印章 (MSCA Seal of Excellence)}（博士后级别），欧盟委员会}{2023}
+\subentry{\textbf{最佳海报奖}，\href{https://rdcu.be/dPjs5}{纤毛器官功能与形态关系}，EMBO 研讨会：Physics of living systems}{2023}
+\subentry{\textbf{Jenny Wang 卓越教学奖}，南加州大学 AME404（推荐人：Dr.~Takahiro Sakai）}{2022}
+\subentry{\textbf{银奖}，美国音频工程学会 (AES) MATLAB 插件竞赛：\href{https://bit.ly/3jVI2xF}{以 $\geq \mathcal{O}(10^3)$ 相位振荡器的同步耦合为音乐合成器}}{2021}
+\subentry{\textbf{优胜队长}，COMAP 数学建模竞赛：在开阔水域中搜索失踪飞机（导师：Dr.~Andrew Spann）}{2015}
+\subentry{\textbf{荣誉成员}，$\Sigma\Gamma\mathrm{T}$ 航空航天荣誉协会，德克萨斯大学奥斯汀分校分会}{2011}
+\subentry{\textbf{决赛入围}，英特尔国际科学与工程大奖赛 (Intel ISEF)}{2010}
+
+% ==================== 专业技能 ====================
+\section*{专业技能}
+MATLAB，Python，数据分析，数据可视化，生物安全柜与荧光显微镜操作，Adobe Illustrator，\LaTeX，OpenSCAD 等
+
+% ==================== 活动报告 ====================
+\section*{活动报告}
+\textbf{2026} 第十四届全国软物质与生命物质物理学术会议（杭州），口头报告：Asymmetry-driven wave-direction selection in a mechanical model of motile cilia（运动纤毛力学模型中由非对称性驱动的波方向选择）\\
+\textbf{2026} 中国生物物理大会 (BSC 2026)（博鳌），报告：Asymmetry-driven wave-direction selection in a mechanical model of motile cilia（运动纤毛力学模型中由非对称性驱动的波方向选择）\\
+\textbf{2026} 集智俱乐部集体智能读书会（线上），主持：\href{https://pattern.swarma.org/study_group_issue/1086}{Emergence of Collective Oscillations in Dense Crowds}（主讲：Dr.~Fran\c{c}ois Gu）\\
+\textbf{2026} 集智俱乐部细胞动力学读书会（线上），受邀报告：\href{https://pattern.swarma.org/study_group_issue/1084}{Multiscale Self-Organization and Emergence in Living Systems: From Motile Cilia}（生命系统中的多尺度自组织与涌现：从运动纤毛出发）\\
+\textbf{2025} 第二十一届中国生物物理大会 (BSC 2025)（成都），微流控细胞分析专题 (S32)：Quantitative Prediction of Ciliated Organ Function through Unified Fluid Modeling（基于统一流体建模的纤毛器官功能定量预测）\\
+\textbf{2024} 德国肺病研究中心 (DZL) PI 研讨会（慕尼黑），受邀报告：High-throughput Mucus Microrheology for Airway Research（与 Dr.~Janna Nawroth 合作）\\
+\textbf{2024.9} 欧洲呼吸学会大会 (ERS Congress)，海报：High-throughput Mucus Microrheology for Donor and Disease Phenotyping（为大型体外疾病模型实验设计的高通量微流变测量方法）\\
+\textbf{2023.9} 莱苏什物理学院：水空中的仿生运动 (Les Houches School of Physics)，受邀报告：\href{https://biolocomotion.sciencesconf.org/485754}{From swimmers to the lung: Understanding the link between cilia ultrastructure and ciliary beat patterns}（从微生物运动到肺部疾病：探究纤毛摆动与内部大分子结构的关联）\\
+\textbf{2023.7} EMBO 生命系统物理研讨会 (Physics of Living Systems)，海报：Flow physics explains morphological diversity of ciliated organs（流体物理解释纤毛器官形态多样性）\\
+\textbf{2023.3} 美国物理学会三月会议 (APS March Meeting)，报告 (\href{https://meetings.aps.org/Meeting/MAR23/Session/PP08.8}{PP08.8})：Flow Physics Explains Morphological Diversity of Ciliated Organs（流体物理解释纤毛器官形态多样性）\\
+\textbf{2023.2} 戈登研究会议：纤毛、黏液及其相互作用 (GRC)，海报：Flow Physics Explains Morphological Diversity of Ciliated Organs（流体物理解释纤毛器官形态多样性）\\
+\textbf{2022.3} 美国物理学会三月会议 (APS March Meeting)，受邀报告（M07.5，为 Prof.~Eva Kanso 代讲）：Cilia Coordination（纤毛间的协同运动）\\
+\textbf{2021.11} 美国物理学会流体力学会议 (APS DFD)，报告：Asymmetric driving forces and spatial heterogeneity enhance metachronal order in ciliary carpets（非对称驱动力与空间异质性对纤毛波状协同运动的影响）\\
+\textbf{2021.9} Janelia 4D 细胞生理学研讨会 (4D Cellular Physiology Workshops)，受邀报告：\href{https://www.youtube.com/watch?v=bn4leLHs9Tk&t=2206s}{Spontaneous coordination of ciliary carpets}（纤毛组织的自发协同运动）\\
+\textbf{2020.4} 物理研究生公开试讲课 (Physics Lecture)，\href{https://slides.com/levincoolxyz/growth}{Mechanics of morphogenesis: surface growth and patterns}（生物形态建成的力学：表面生长下的规律）\\
+\textbf{2019.8} 南加大暑期高中生科普演讲 (SHINE USC)，Experiments on the fantastic strangeness of viscosity and elasticity（物体流变性的奇妙之旅）\\
+\textbf{2015.2} 德州大学中小学生工程科普日 (Introduce a Girl to Engineering Day)，Balloon rockets and iterative engineering design（玩气球火箭学迭代设计）
+
+% ==================== 其他过往项目 ====================
+\section*{其他过往项目}
+\entryhead{植物快速运动的能量权衡分析}{合作：Prof.~Orit Peleg, Dr.~Mattia Serra, Samantha Hill, Nina Ning}
+\begin{itemize}
+  \item 针对含羞草枝条折叠引起的风阻力减少做数学和模拟分析（数学科学研究所 MSRI 与 Janelia 研究院 2018 年暑期研讨会）。
+\end{itemize}
+
+\entryhead{离散逆谱问题分析}{导师：Prof.~Etienne Vouga, Prof.~Keenan Crane}
+\begin{itemize}
+  \item 利用数值 Laplace-Beltrami 谱重建离散的零亏格曲面。
+\end{itemize}
+
+\entryhead{GRACE 卫星数据处理}{导师：Prof.~Srinivas Bettadpur}
+\begin{itemize}
+  \item 针对航天器加速度计与质心失准的参数建模，对加速度计读数、推力器点火模式和恒星敏感器异常的相关性作分析，并研究信噪比与重力模型拟合残差是否存在地区关联（德州大学空间研究中心 CSR 本科生科研助理职位）。
+\end{itemize}
+
+% ==================== 研究生专业课程 ====================
+\section*{研究生专业课程}
+\entryhead{美国南加州大学（按时间倒序）}{2016 - 2020}
+\subentry{涌现现象物理学 Physics of Emergent Phenomena}{Prof.~Christoph Haselwandter}
+\subentry{微分几何中的计算方法 Computational Differential Geometry}{Prof.~Anand Joshi}
+\subentry{动力系统中的混沌现象 Transition to Chaos in Dynamical Systems}{Prof.~Paul Newton}
+\subentry{水陆空生物运动力学 Mechanics of Locomotion in Air, Water, and on Land}{Prof.~Eva Kanso}
+\subentry{热力学与统计物理 Thermodynamics and Statistical Mechanics}{Prof.~Christoph Haselwandter}
+\subentry{不可压缩流体与湍流 Incompressible Fluids and Turbulence}{Prof.~Mitul Luhar}
+\subentry{福卡斯方法（旁听）Fokas method (audit)}{Prof.~Athanassios Fokas}
+
+\vspace{3pt}
+\entryhead{美国德克萨斯大学奥斯汀分校（按时间倒序）}{2013 - 2016}
+\subentry{代数几何（旁听）Algebraic Geometry (audit)}{Prof.~David Ben-Zvi}
+\subentry{黎曼几何（旁听）Riemann Surfaces (audit)}{Prof.~Tim Perutz}
+\subentry{代数 Algebra}{Prof.~Felipe Voloch}
+\subentry{几何中的 K 理论 K-theory as it appears in geometry}{Prof.~Dan Freed}
+\subentry{代数拓扑（单独授课）Topics in algebraic topology (reading Peter May's Concise Course)}{Prof.~Andrew Blumberg}
+\subentry{四维流形拓扑（旁听）4-Manifold Topology (audit)}{Prof.~Robert Gompf}
+\subentry{微分拓扑 Differential Topology}{Prof.~Andrew Neitzke}
+\subentry{D-模理论（旁听）D-modules (audit)}{Dr.~Sam Gunningham}
+\subentry{实分析 Real Analysis}{Prof.~Lewis Bowen}
+\subentry{代数拓扑 Algebraic Topology}{Prof.~Michael Starbird}
+\subentry{复分析 Complex Analysis}{Prof.~Thomas Chen}
+\subentry{随机信号的统计检测与估计理论 Stochastic Detection and Estimation}{Prof.~Todd Humphreys}
+\subentry{有限元方法基础 Finite Elements Methods}{Prof.~Mary Wheeler}
+\subentry{全球卫星导航系统信号处理 GNSS Signal Processing}{Prof.~Todd E.~Humphreys}
+
+\end{document}
