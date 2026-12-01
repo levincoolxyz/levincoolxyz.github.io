@@ -1,5 +1,5 @@
 \documentclass[10pt,letterpaper]{res}
-\usepackage{color,soul}
+\usepackage{xcolor,soul}
 %\usepackage[latin1]{inputenc}
 \usepackage{amsmath,amsfonts,amssymb}
 \usepackage{array,longtable}
@@ -8,6 +8,8 @@
 
 %xelatex parameter
 \usepackage{url,hyperref}
+\definecolor{urlblue}{HTML}{1A4E8A}
+\hypersetup{colorlinks=true,urlcolor=urlblue,linkcolor=urlblue,citecolor=urlblue}
 \usepackage{xltxtra,fontspec,xunicode}
 \defaultfontfeatures{Scale=MatchLowercase}
 %\setromanfont{Adobe Garamond Pro}
@@ -53,20 +55,19 @@
 		\sepline
 		\begin{longtable}{@{}>{\raggedright}p{0.5\linewidth}
 				p{\dimexpr0.5\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-			{\bf Birth Year:} 1992 & {\bf Address:} Lerchenauerstra{\ss}e 4, D-80809 M{\"u}nchen\\
-			{\bf Citizenship:} China, People's Republic of & {\bf Mobile:} +49 1515 597 4990\\
-			{\bf E-mail:} feng.ling@helmholtz-munich.de & {\bf Webpage:} \href{http://gofling.me/}{http://gofling.me/}\\
-			{\bf ORCID:} 0000-0002-1766-073X & {\bf Google Scholar:} \href{https://scholar.google.com/citations?user=nTfZSioAAAAJ&hl=en}{link to profile page}
+			{\bf Birth Year:} 1992 & {\bf Office:} BoLingLou A505, Nankai Univ., Tianjin 300071\\
+			{\bf Citizenship:} China, People's Republic of & {\bf Mobile:} +86 177 2535 1962\\
+			{\bf E-mail:} ling.feng@nankai.edu.cn & {\bf Webpage:} \href{https://gofling.me/}{https://gofling.me/}\\
+			{\bf ORCID:} \href{https://orcid.org/0000-0002-1766-073X}{0000-0002-1766-073X} & {\bf Google Scholar:} \href{https://scholar.google.com/citations?user=nTfZSioAAAAJ&hl=en}{nTfZSioAAAAJ}
 		\end{longtable}
 		\vsrk\vsrk
 		\section{EMPLOYMENT}
 		\sepline
 		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
 				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-			\hspace{-4ex}{2022 - } & {\bf Postdoc}, Helmholtz Pioneer Campus, Helmholtz Zentrum M\"uchen (HMGU), PI: \textit{Dr.~Janna Nawroth}\\
+			\hspace{-4ex}{2026 - } & {\bf Professor}, School of Physics, Nankai University (\href{https://physics.nankai.edu.cn/_s21/lf1_en/main.psp}{Faculty Page: EN} / \href{https://physics.nankai.edu.cn/lf1/main.psp}{CN})\\
+			\hspace{-4ex}{2022 - 2025} & {\bf Postdoc}, Helmholtz Pioneer Campus / Bioengineering Center (IBMI), Helmholtz Munich, PI: \textit{Dr.~Janna Nawroth}\\
 			\hspace{-4ex}{2017 - 2022} & {\bf Research Assistant / Resource Worker}, Bio-Inspired Motion Lab at USC, PI: \textit{Prof.~Eva Kanso}\\
-			\hspace{-4ex}{2021} & {\bf Teaching Assistant}, Computational Solutions to Engineering Problems (AME 404), \textit{Dr.~Takahiro Sakai}\\
-			\hspace{-4ex}{2016} & {\bf Teaching Assistant}, Engineering Thermodynamics (AME 310), \textit{Prof.~J.~Domaradzki and A.~Penkova}\\
 			\hspace{-4ex}{2013 - 2015} & {\bf Research Assistant}, Center for Space Research at UT Austin, PI: \textit{Prof.~Srinivas Bettadpur}\\
 			%	\hspace{-4ex}{2011} & {\bf Intern}, Zhongchu Development Stock Ltd., Tianjin Xingang Branch
 		\end{longtable}
@@ -97,50 +98,41 @@
 %			& \hphantom{F.~Ling,} \textbf{Learning tube feet control for sea star locomotion}, \textit{(in preparation)}\\			
 %			& \nhphantom{2.~}9.~F.~Ling, H.~Guo, and E.~Kanso, \\
 %			& \hphantom{F.~Ling,} Cilia Inspired Pumps, \textit{(in preparation)}\\
-
-			\nhphantom{\hspace{-4ex}{2024} }
-			& \nhphantom{12.~}12.~\textbf{F.~Ling}, Y.~Man, and E.~Kanso*, \textit{Flagellar Wave Reversal via Molecular Motor Asymmetry}, \textbf{(in prep)}\\
-			
-			& \nhphantom{10.~}11.~\textbf{F.~Ling}, A.T.~Sahin, B.~Miller-Naranjo, S.~Aime, D.~Roth, N.~Tepho, A.S.~Vendrame, E.~Emken, M.~Kiechle,\\
-			& \hphantom{F.~Ling,} Y.~Tesfaigzi, O.~Lieleg, and J.C.~Nawroth*,  \textit{High-throughput Mucus Microrheology for Donor and Disease}\\
-			& \hphantom{F.~Ling,}  \textit{Phenotyping}, \href{https://www.biorxiv.org/content/10.1101/2025.01.09.632077v2}{\textbf{BioRxiv}}\\
-			
-			& \nhphantom{10.~}10.~D.~Roth$^\#$, A.T.~Sahin$^\#$, \textbf{F.~Ling}, C.N.~Senger, E.J.~Quiroz, B.A.~Calvert, A.~van der Does, T.G.~Güney,  \\
-			& \hphantom{F.~Ling,} N.~Tepho, S.~Glasl, A.~van Schadewijk, L.~von Schledorn, R.~Olmer, Eva Kanso, J.C.~Nawroth* \\
-			& \hphantom{F.~Ling,} and A.L.~Ryan*, \textit{Structure-function Relationships of Mucociliary Clearance in Human Airways},\\
-			& \hphantom{F.~Ling,}  \href{https://nature.com/articles/s41467-025-5766z}{\textbf{Nature Communications}} \\
-			
-			\hspace{-4ex}{2024} 
-			& \nhphantom{2.~}9.~C.~Huang, \textbf{F.~Ling}, and E.~Kanso*, \textit{Collective Phase Transitions in Confined Fish Schools}, \href{https://www.pnas.org/doi/10.1073/pnas.2406293121}{\textbf{PNAS}}\\
-			
-			& \nhphantom{2.~}8.~\textbf{F.~Ling}, T.~Essock-Burns, M.~McFall-Ngai, K.~Katija, J.C.~Nawroth* and E.~Kanso*, \\
-			& \hphantom{F.~Ling,} \textit{Flow Physics Guides Morphology of Ciliated Organs,} \href{https://rdcu.be/dPjs5}{\textbf{Nature Physics}}\\
-			
-%			\hspace{-4ex}{2023}
-			& \nhphantom{2.~}7.~H.~Hang, Y.~Jiao, S.~Heydari, \textbf{F.~Ling}, J.~Merel, and E.~Kanso*, \textit{Interpretable and Generalizable Strategies
-			for Stably} \\
-			& \hphantom{F.~Ling,} \textit{Following Hydrodynamic Trails}, \href{https://doi.org/10.1101/2023.12.15.571932}{\textbf{BioRxiv}} \\
-					
-			& \nhphantom{2.~}6.~Y.~Jiao$^\#$, \textbf{F.~Ling}$^\#$, S.~Heydari$^\#$, N.~Heess, J.~Merel, and E.~Kanso*, \textit{Deep Dive into Model-free Reinforcement } \\
-			& \hphantom{F.~Ling,} \textit{Learning for Biological and Robotic Systems: Theory and Practice}, \href{https://arxiv.org/abs/2405.11457}{\textbf{arXiv}}\\
-			
-		    \hspace{-4ex}{2022}
-		    & \nphantom{2.~}5.~A.V.~Kanale$^\#$, \textbf{F.~Ling}$^\#$, H.~Guo, S.F.~F\"urthauer, E.~Kanso*, \textit{Spontaneous Phase Coordination and Fluid Pumping} \\
-			& \hphantom{F.~Ling,} \textit{in Model Ciliary Carpets}, \href{https://www.pnas.org/doi/10.1073/pnas.2214413119}{\textbf{PNAS}}\\
-			
-			\hspace{-4ex}{2021}			
-			& \nhphantom{2.~}4.~Y.~Jiao$^\#$, \textbf{F.~Ling}$^\#$, S.~Heydari$^\#$, N.~Heess, J.~Merel, and E.~Kanso*, \textit{Learning to Swim in Potential Flow,} \\
-			& \hphantom{F.~Ling,} \href{https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.6.050505}{\textbf{Phys.~Rev.~Fluids.}}\\
-			
-			& \nhphantom{2.~}3.~\textbf{F.~Ling} and E.~Kanso*, \textit{Octopus-Inspired Arm Movements,} \textbf{Bioinspired Sensing, Actuation, and Control}\\
-			& \hphantom{F.~Ling,} \textbf{in Underwater Soft Robotic Systems} \href{https://link.springer.com/chapter/10.1007/978-3-030-50476-2_11}{[chapter link]}\\
-			
-			\hspace{-4ex}{2019} 
-			& \nhphantom{2.~}2.~Y.~Man$^\#$, \textbf{F.~Ling}$^\#$, and E.~Kanso*, \textit{Cilia Oscillations,} \href{https://royalsocietypublishing.org/doi/10.1098/rstb.2019.0157}{ \textbf{Phil.~Trans.~R.~S.~B}}\\
-			
-			\hspace{-4ex}{2018}
-			& \nhphantom{1.~}1.~\textbf{F.~Ling}, H.~Guo, and E.~Kanso*, \textit{Instability-driven Oscillations of Elastic Microfilaments},  \href{https://royalsocietypublishing.org/doi/full/10.1098/rsif.2018.0594}{\textbf{J.~R.~S.~Interface}}\\
+			\nhphantom{\hspace{-4ex}{2026} } & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{15.~}15.~\textbf{F.~Ling}, Y.~Man, and E.~Kanso*, \textit{Flagellar Wave Reversal via Molecular Motor Asymmetry}, \textbf{(in prep)}\\[0.4ex]
+			\hspace{-4ex}{2026} & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{14.~}14.~B.~Wang, Q.~Sun, F.~Hu*, J.~Li, H.~Hu, \textbf{F.~Ling}*, J.~Xu, and L.~Pan*, \textit{A Cascaded Acoustofluidic Device with Full-Field Acoustic Coverage for Robust Size-Based Separation of Microparticle Mixtures}, \href{https://doi.org/10.1016/j.microc.2026.119407}{\textbf{Microchem.~J.}}\\[0.4ex]
+			& \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{13.~}13.~M.~Sedaghat*, P.~Anagnostopoulou, J.C.~Nawroth, L.~M\"uller, \textbf{F.~Ling}, A.~Pukaluk, M.~Schneiter, P.R.~Sears, and S.~Kassinos*, \textit{Multilayer Hydrodynamic Modeling of the Airway Surface Liquid Reveals Impaired Transport in HYDIN-Related Primary Ciliary Dyskinesia}, \href{https://doi.org/10.1016/j.bpj.2026.10.017}{\textbf{Biophys.~J.}}\\[0.4ex]
+			& \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{12.~}12.~M.C.~Melo-Narvaez, C.~Eger, W.~Bertrams, B.J.~Benedikter, \textbf{F.~Ling}, M.R.~Jones, A.L.~Jung, K.~Pauck, B.C.~Weckler, H.~Pott, T.~Procida-Kowalski, J.~Wilhelm, E.~Vollmeister, H.~Garn, A.~Kirschbaum, G.~Rohde, M.~Wygrecka, J.C.~Nawroth, C.~Talavera-L\'opez, B.~Schmeck, and M.~Lehmann*, \textit{Single-Cell Mapping Reveals CXCL11 as a Driver of Mucus Production and Inflammation in Influenza A Virus Exacerbation in COPD}, \href{https://doi.org/10.1136/thorax-2025-224202}{\textbf{Thorax}}\\[0.4ex]
+			& \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{11.~}11.~\textbf{F.~Ling}, A.T.~\c{S}ahin, B.M.~Naranjo, S.~Aime, D.~Roth, A.~Pukaluk, N.~Tepho, R.~Augustin, B.~Zampa, A.S.~Vendrame, M.-C.~Klassen, E.~Emken, M.~Kiechle, M.G.~Stoleriu, P.~Mertsch, R.~Olmer, Y.~Tesfaigzi, O.~Lieleg, and J.C.~Nawroth*, \textit{A General High-Throughput Mucus Microrheology Platform for Quantitative and Scalable Mucus Phenotyping}, \href{https://doi.org/10.1002/advs.77750}{\textbf{Advanced Science}}\\[0.4ex]
+			& \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{10.~}10.~Y.~Jiao$^\#$, \textbf{F.~Ling}$^\#$, S.~Heydari$^\#$, N.~Heess, J.~Merel, and E.~Kanso*, \textit{Deep Dive into Model-Free Reinforcement Learning for Underwater Locomotion: Theory and Practice}, \href{https://doi.org/10.1088/1748-3190/ae4930}{\textbf{Bioinspir.~Biomim.}}\\[0.4ex]
+			\hspace{-4ex}{2025} & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{9.~}9.~D.~Roth$^\#$, A.T.~\c{S}ahin$^\#$, \textbf{F.~Ling}, N.~Tepho, C.N.~Senger, E.J.~Quiroz, B.A.~Calvert, A.M.~van der Does, T.G.~G\"uney, S.~Glasl, A.~van Schadewijk, L.~von Schledorn, R.~Olmer, E.~Kanso, J.C.~Nawroth*, and A.L.~Ryan*, \textit{Structure-Function Relationships of Mucociliary Clearance in Human Airways}, \href{https://doi.org/10.1038/s41467-025-57667-z}{\textbf{Nature Communications}}\\[0.4ex]
+			\hspace{-4ex}{2024} & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{8.~}8.~C.~Huang, \textbf{F.~Ling}, and E.~Kanso*, \textit{Collective Phase Transitions in Confined Fish Schools}, \href{https://www.pnas.org/doi/10.1073/pnas.2406293121}{\textbf{PNAS}}\\[0.4ex]
+			& \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{7.~}7.~\textbf{F.~Ling}, T.~Essock-Burns, M.~McFall-Ngai, K.~Katija, J.C.~Nawroth* and E.~Kanso*, \textit{Flow Physics Guides Morphology of Ciliated Organs}, \href{https://rdcu.be/dPjs5}{\textbf{Nature Physics}}\\[0.4ex]
+			\hspace{-4ex}{2023} & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{6.~}6.~H.~Hang, Y.~Jiao, S.~Heydari, \textbf{F.~Ling}, J.~Merel, and E.~Kanso*, \textit{Interpretable and Generalizable Strategies for Stably Following Hydrodynamic Trails}, \href{https://doi.org/10.1101/2023.12.15.571932}{\textbf{BioRxiv}}\\[0.4ex]
+			\hspace{-4ex}{2022} & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{5.~}5.~A.V.~Kanale$^\#$, \textbf{F.~Ling}$^\#$, H.~Guo, S.F.~F\"urthauer, and E.~Kanso*, \textit{Spontaneous Phase Coordination and Fluid Pumping in Model Ciliary Carpets}, \href{https://www.pnas.org/doi/10.1073/pnas.2214413119}{\textbf{PNAS}}\\[0.4ex]
+			\hspace{-4ex}{2021} & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{4.~}4.~Y.~Jiao$^\#$, \textbf{F.~Ling}$^\#$, S.~Heydari$^\#$, N.~Heess, J.~Merel, and E.~Kanso*, \textit{Learning to Swim in Potential Flow}, \href{https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.6.050505}{\textbf{Phys.~Rev.~Fluids.}}\\[0.4ex]
+			& \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{3.~}3.~\textbf{F.~Ling} and E.~Kanso*, \textit{Octopus-Inspired Arm Movements}, \textbf{Bioinspired Sensing, Actuation, and Control in Underwater Soft Robotic Systems} \href{https://link.springer.com/chapter/10.1007/978-3-030-50476-2_11}{[chapter link]}\\[0.4ex]
+			\hspace{-4ex}{2020} & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{2.~}2.~Y.~Man$^\#$, \textbf{F.~Ling}$^\#$, and E.~Kanso*, \textit{Cilia Oscillations}, \href{https://royalsocietypublishing.org/doi/10.1098/rstb.2019.0157}{\textbf{Phil.~Trans.~R.~S.~B}}\\[0.4ex]
+			\hspace{-4ex}{2018} & \hangindent=2.2em\hangafter=1 \leavevmode\nhphantom{1.~}1.~\textbf{F.~Ling}, H.~Guo, and E.~Kanso*, \textit{Instability-driven Oscillations of Elastic Microfilaments}, \href{https://royalsocietypublishing.org/doi/full/10.1098/rsif.2018.0594}{\textbf{J.~R.~S.~Interface}}\\
 			& {\scriptsize \# - equal contribution, * - corresponding author}\\
+		\end{longtable}
+		\vsrk\vsrk
+		\section{PATENTS}
+		\sepline
+		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
+				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
+			\hspace{-4ex}{2026} & J.C.~Nawroth, D.~Roth, D.~Payandehjoo, and \textbf{F.~Ling}, \textit{Device for Trapping Cells and System and Method for Examining Cells, in particular Ciliated Cells}, European Patent Application \textbf{EP26201585.2} (Aug.~28, 2026).\\[0.4ex]
+			\hspace{-4ex}{2023} & E.~Kanso, J.C.~Nawroth, \textbf{F.~Ling}, K.K.~Young, M.J.~McFall-Ngai, and M.~Shelley, \textit{Rational Design of Microfluidic Pumps Incorporating Actively Beating Cilia}, U.S.~Patent Application Publication \href{https://patents.google.com/patent/US20230158495A1/en}{\textbf{US 2023/0158495 A1}} (filed Sep.~19, 2022; provisional No.~63/281,513, Nov.~19, 2021).\\
+		\end{longtable}
+		\vsrk\vsrk
+		\section{GRANTS \& FUNDING}
+		\sepline
+		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
+				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
+			\hspace{-4ex}{2027 - 2029} & {\bf Principal Investigator}, National Natural Science Foundation of China (NSFC) Young Scientists Fund (Category C), Grant No.~T2600476, \textit{Evolutionary formation and dynamics of motile ciliated organs via multiscale coupled-oscillator theory} (ongoing).\\[0.4ex]
+			\hspace{-4ex}{2025} & {\bf Participant}, ERC Proof of Concept Grant No.~101212905, \textit{AI4Cilia} (Mar.~-- Dec.~2025).\\[0.4ex]
+			\hspace{-4ex}{2024 - 2025} & {\bf Participant}, Volkswagen Foundation Pioneering Research Grant, \textit{Switchable flow networks in the brain} (Jan.~2024 -- Dec.~2025).\\[0.4ex]
+			\hspace{-4ex}{2022 - 2025} & {\bf Participant}, ERC Starting Grant No.~950219, \textit{MecCOPD} (Sep.~2022 -- Dec.~2025).\\[0.4ex]
+			\hspace{-4ex}{2022 - 2024} & {\bf Participant}, NIH NHLBI R01 Grant No.~HL152633, \textit{Quantitative analysis of mucociliary clearance in airway ciliopathies} (Jan.~2022 -- Sep.~2024, completed).\\
 		\end{longtable}
 		\vsrk\vsrk
 		\section{RESEARCH INTERESTS (*) and EXPERIENCES}
@@ -199,52 +191,26 @@
 			& Studied geographical significance of GRACE on-board SNR w.r.t.~gravity model post-fit residue\\
 			
 		\end{longtable}
-		%\vspace*{-4.5ex}
-		%\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
-		%        p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-		%\hspace{-4ex}{2014 - 2015} & 
-		%{\bf For the CSE Certificate Program}, advised by \textit{Ren\'e Hiemstra}\\
-		%& Investigated applications of discrete exterior calculus and discrete differential geometry for exact conservation finite element methods (mixed-methods)\\
-		%& Explored some distributed computing implications using OpenMP\\
-		%
-		%\end{longtable}
-%		\vspace*{-4.5ex}
-%		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
-%				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-%			\hspace{-4ex}{2014} & {\bf Senior Design Project}, CubeSat Orbital Re-entry Vehicle System (CORVUS), in a team of 12\\
-%			& Investigated challenges and possible solutions for the CubeSat orbital (LEO) re-entry problem \\
-%			& In charge of simulation of the re-entry and parameter design for thermal subsystem\\
-%			
-%		\end{longtable}
-%		\vspace*{-4.5ex}
-%		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
-%				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-%			\hspace{-4ex}{2011 - 2014} & {\bf for Longhorn Rocket Association}\\
-%			& Designed and implemented software ground station and developed post-flight sensor fusion analysis for a high power (L2) rocket payload, joint with \textit{Scott Almond}\\
-%			& Designed and machined model rockets from primitive components (e.g. uncured fiberglass)\\
-%			
-%		\end{longtable}
-		%\vspace*{-4.5ex}
-		%\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
-		%        p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-		%\hspace{-4ex}{2012} & {\bf for Satellite Navigation Courses}, advised by Prof.~Todd Humphreys\\
-		%	& Built a software GPS receiver based on Square Root Information Filters in MATLAB\\
-		%	& Tested dual frequency carrier-phase differential GPS capability for the GRID receiver\\
-		%
-		%\end{longtable}
-%		\vspace*{-4.5ex}
-%		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
-%				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-%			\hspace{-4ex}{2010 - 2011} & {\bf TRICK Modeling and Simulation Research Initiatives}, in a team of 6\\
-%			&	Generated Mars rover landing graphical simulation, results presented at NASA-JSC\\
-%			&	Developed interfacing codes based on NASA software (TRICK, AGEA, and EDGE)\\[-1ex]
-%		\end{longtable}
+		\vsrk\vsrk
+		\section{TEACHING}
+		\sepline
+		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
+				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
+			\hspace{-4ex}{2026 Fall} & {\bf Instructor}, \textit{English Skills as a Physicist} (PHYS0025, Professional English for Physics), School of Physics, Nankai University\\
+			& Undergraduate course for the Class of 2024 training independent scientific reasoning and communication in English through university-level physics, critical reading of primary research papers, and live interactive discussion.\\[0.6ex]
+			\hspace{-4ex}{2026 Sum.} & {\bf Instructor}, \textit{Hands-on Introduction to Complex Systems} (Introduction to Complex Systems Modeling), School of Physics, Nankai University\\
+			& Intensive two-week (32-class-hour) English-taught summer course guiding 32 undergraduates in teams to turn complex-systems physics ideas into minimal models, reproducible simulations, parameter studies, and English presentations.\\[0.6ex]
+			\hspace{-4ex}{2021} & {\bf Teaching Assistant}, Computational Solutions to Engineering Problems (AME 404), USC, \textit{Dr.~Takahiro Sakai}\\
+			\hspace{-4ex}{2016} & {\bf Teaching Assistant}, Engineering Thermodynamics (AME 310), USC, \textit{Prof.~J.~Domaradzki and A.~Penkova}\\
+		\end{longtable}
 		\vsrk\vsrk
 		\section{AWARDS}
 		\sepline
 		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
 				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-			\hspace{-4ex}{2023} & \textbf{First Place Poster} on \href{https://rdcu.be/dPjs5}{ciliated duct morphologies} for EMBO Workshop: Physics of living systems.\\
+			\hspace{-4ex}{2026} & \textbf{Nankai University Hundred Young Academic Leaders Program (A)}.\\
+			\hspace{-4ex}{2023} & \textbf{Marie Sklodowska-Curie Actions (MSCA) Seal of Excellence} (Postdoctoral level), European Commission.\\
+			& \textbf{First Place Poster} on \href{https://rdcu.be/dPjs5}{ciliated duct morphologies} for EMBO Workshop: Physics of living systems.\\
 			\hspace{-4ex}{2022} & \textbf{Jenny Wang Excellence in Teaching Award,} coursework coordination for USC AME404 (\textit{Dr.~T.~Sakai}). \\
 			\hspace{-4ex}{2021} & {\bf Second Place Winner,} AES Student MATLAB Plugin Competition Entry, \href{https://bit.ly/3jVI2xF}{Synchronized Sythesis: A music synthesizer enabled by the synchronization of {many} ($\geq\mathcal{O}(10^3)$) coupled phased oscillators.} \\
 			\hspace{-4ex}{2015} & {\bf Meritorious Winner} Team Lead, COMAP Mathematical Contest In Modeling,\\
@@ -266,14 +232,20 @@
 		\sepline
 		\begin{longtable}{@{}>{\raggedright}p{0.07\linewidth}
 				p{\dimexpr0.95\linewidth-2\tabcolsep-\arrayrulewidth\relax}@{}}
-			\hspace{-4ex}{2024} & {\bf European Respiratory Society (ERS) Congress}, Poster: High-throughput Mucus Microrheology for Donor and Disease Phenotyping\\
-			\hspace{-4ex}{2023} & {\bf Les Houches School of Physics: Bio-Inspired Aerial and Aquatic Locomotion}, 
+			\hspace{-4ex}{2026} & {\bf 14th National Conference on Soft Matter and Living Matter Physics} (Hangzhou), Oral Presentation: Asymmetry-driven wave-direction selection in a mechanical model of motile cilia\\
+			& {\bf Chinese Biophysics Congress (BSC 2026)} (Boao), Asymmetry-driven wave-direction selection in a mechanical model of motile cilia\\
+			& {\bf Swarma Club Reading Group on Collective Intelligence} (Online), Host: \href{https://pattern.swarma.org/study_group_issue/1086}{Emergence of Collective Oscillations in Dense Crowds} (Speaker: \textit{Dr.~Fran\c{c}ois Gu})\\
+			& {\bf Swarma Club Reading Group on Cell Dynamics} (Online), Invited Seminar: \href{https://pattern.swarma.org/study_group_issue/1084}{Multiscale Self-Organization and Emergence in Living Systems: From Motile Cilia}\\
+			\hspace{-4ex}{2025} & {\bf 21st Chinese Biophysics Congress (BSC 2025)} (Chengdu), Cell Analysis on Microfluidics Session (S32): Quantitative Prediction of Ciliated Organ Function through Unified Fluid Modeling\\
+			\hspace{-4ex}{2024} & {\bf German Center for Lung Research (DZL) PI Symposium} (Munich), Invited Talk: High-throughput Mucus Microrheology for Airway Research (with \textit{Dr.~Janna Nawroth})\\
+			& {\bf European Respiratory Society (ERS) Congress}, Poster: High-throughput Mucus Microrheology for Donor and Disease Phenotyping\\
+			\hspace{-4ex}{2023} & {\bf Les Houches School of Physics: Bio-Inspired Aerial and Aquatic Locomotion}, Invited Talk: 
 			\href{https://biolocomotion.sciencesconf.org/485754}{From swimmers to the lung: Understanding the link between cilia ultrastructure and ciliary beat patterns}\\
 			& {\bf American Physical Society (APS) March Meeting}, Flow Physics Explains Morphological Diversity of Ciliated Organs, \href{https://meetings.aps.org/Meeting/MAR23/Session/PP08.8}{PP08.8}\\
 			& {\bf Gordon Research Conference (GRC): Cilia, Mucus and Mucociliary Interactions}, Poster: Flow Physics Explains Morphological Diversity of Ciliated Organs\\
-			\hspace{-4ex}{2022} & {\bf APS March Meeting}, Cilia Coordination (substitute presentation for \textit{Prof.~Eva Kanso}'s invited talk M07:5)\\
+			\hspace{-4ex}{2022} & {\bf APS March Meeting}, Cilia Coordination (in place of \textit{Prof.~Eva Kanso}'s invited talk M07:5)\\
 			\hspace{-4ex}{2021} & {\bf APS Division of Fluid Dynamics Meeting (DFD)}, Asymmetric driving forces and spatial heterogeneity enhance metachronal order in ciliary carpets\\
-			{} & {\bf Janelia 4D Cellular Physiology Workshops},  \href{https://www.youtube.com/watch?v=bn4leLHs9Tk&t=2206s}{Sponatenous coordination of ciliary carpets} {\scriptsize \href{https://youtu.be/JoyPuDofM3g}{remastered version}}\\
+			{} & {\bf Janelia 4D Cellular Physiology Workshops}, Invited Talk: \href{https://www.youtube.com/watch?v=bn4leLHs9Tk&t=2206s}{Spontaneous coordination of ciliary carpets}\\
 			\hspace{-4ex}{2020} & {\bf Course lecture}, \href{https://slides.com/levincoolxyz/growth}{Mechanics of morphogenesis: surface growth and patterns}\\
 			\hspace{-4ex}{2019 - 2020} & {\bf APS DFD}, Proximal-to-distal molecular motor asymmetry controls flagellar wave reversals\\
 			{} & {\bf SHINE USC} (for HS students), Experiments on the fantastic strangeness of viscosity and elasticity\\
